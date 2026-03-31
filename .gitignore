@@ -1,0 +1,8 @@
+.*
+!/.gitignore
+node_modules/
+.cache/
+.npm/
+.nvm/
+build/
+dist/
